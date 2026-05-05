@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>히로시마 4일</name>
+    <description>5/14 (목) – 5/17 (일), 2026</description>
+    <Style id="day1-pin">
+      <IconStyle>
+        <color>ff4639e6</color>
+        <scale>1.15</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon>
+        <hotSpot x="32" y="1" xunits="pixels" yunits="pixels"/>
+      </IconStyle>
+      <LabelStyle><scale>0.9</scale></LabelStyle>
+    </Style>
+    <Style id="day1-line">
+      <LineStyle>
+        <color>b04639e6</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="day2-pin">
+      <IconStyle>
+        <color>ff8f9d2a</color>
+        <scale>1.15</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon>
+        <hotSpot x="32" y="1" xunits="pixels" yunits="pixels"/>
+      </IconStyle>
+      <LabelStyle><scale>0.9</scale></LabelStyle>
+    </Style>
+    <Style id="day2-line">
+      <LineStyle>
+        <color>b08f9d2a</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="day3-pin">
+      <IconStyle>
+        <color>ff61a2f4</color>
+        <scale>1.15</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon>
+        <hotSpot x="32" y="1" xunits="pixels" yunits="pixels"/>
+      </IconStyle>
+      <LabelStyle><scale>0.9</scale></LabelStyle>
+    </Style>
+    <Style id="day3-line">
+      <LineStyle>
+        <color>b061a2f4</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="day4-pin">
+      <IconStyle>
+        <color>ff7d756c</color>
+        <scale>1.15</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon>
+        <hotSpot x="32" y="1" xunits="pixels" yunits="pixels"/>
+      </IconStyle>
+      <LabelStyle><scale>0.9</scale></LabelStyle>
+    </Style>
+    <Style id="day4-line">
+      <LineStyle>
+        <color>b07d756c</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="layer-food-pin">
+      <IconStyle>
+        <color>ffe55d9b</color>
+        <scale>1.0</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/pal2/icon32.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="layer-shopping-pin">
+      <IconStyle>
+        <color>ffff863a</color>
+        <scale>1.0</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/pal3/icon21.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="layer-optional-pin">
+      <IconStyle>
+        <color>ffbdb5ad</color>
+        <scale>1.0</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/pal4/icon49.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Folder>
+      <name>Day 1 · 도착 &amp; 시내 동쪽 (2026-05-14)</name>
+      <description>5 stops</description>
+      <Placemark>
+        <name>1. 히로시마 공항 (HIJ)</name>
+        <description>🕒 13:40
+📍 transit
+리무진버스로 시내 이동 (¥1,500)</description>
+        <styleUrl>#day1-pin</styleUrl>
+        <Point><coordinates>132.9194,34.4361,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>2. 히로시마 현립미술관</name>
+        <description>📍 sight
+슛케이엔 정원 바로 옆</description>
+        <styleUrl>#day1-pin</styleUrl>
+        <Point><coordinates>132.4677,34.3974,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>3. 슛케이엔 정원</name>
+        <description>💴 ¥260
+📍 sight</description>
+        <styleUrl>#day1-pin</styleUrl>
+        <Point><coordinates>132.466,34.397,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>4. 히로시마성 (외부만)</name>
+        <description>📍 sight
+내부 입장 X — 외관 산책</description>
+        <styleUrl>#day1-pin</styleUrl>
+        <Point><coordinates>132.4593,34.4026,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>5. 히로시마 미술관</name>
+        <description>📍 sight
+중앙공원 안. 인상파 컬렉션</description>
+        <styleUrl>#day1-pin</styleUrl>
+        <Point><coordinates>132.457,34.3974,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>도착 &amp; 시내 동쪽 — 동선</name>
+        <styleUrl>#day1-line</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>132.9194,34.4361,0 132.4677,34.3974,0 132.466,34.397,0 132.4593,34.4026,0 132.457,34.3974,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 2 · 평화기념공원 &amp; 시내 쇼핑 (2026-05-15)</name>
+      <description>6 stops</description>
+      <Placemark>
+        <name>1. 원폭돔</name>
+        <description>🕒 오전
+📍 sight</description>
+        <styleUrl>#day2-pin</styleUrl>
+        <Point><coordinates>132.4536,34.3955,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>2. 오코노미야키 나가타야</name>
+        <description>📍 food
+히로시마식 — 원폭돔 바로 근처</description>
+        <styleUrl>#day2-pin</styleUrl>
+        <Point><coordinates>132.4537,34.3946,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>3. 평화기념공원</name>
+        <description>📍 sight</description>
+        <styleUrl>#day2-pin</styleUrl>
+        <Point><coordinates>132.4525,34.3925,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>4. 평화의 불</name>
+        <description>📍 sight</description>
+        <styleUrl>#day2-pin</styleUrl>
+        <Point><coordinates>132.4528,34.3933,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>5. 히로시마 평화기념자료관</name>
+        <description>📍 sight
++ 강변 산책. 해질녘 분위기 추천</description>
+        <styleUrl>#day2-pin</styleUrl>
+        <Point><coordinates>132.4523,34.3915,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>6. 소고 히로시마텐 (백화점)</name>
+        <description>📍 shop
+쇼핑 마무리. 버스센터 바로 옆</description>
+        <styleUrl>#day2-pin</styleUrl>
+        <Point><coordinates>132.4593,34.3974,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>평화기념공원 &amp; 시내 쇼핑 — 동선</name>
+        <styleUrl>#day2-line</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>132.4536,34.3955,0 132.4537,34.3946,0 132.4525,34.3925,0 132.4528,34.3933,0 132.4523,34.3915,0 132.4593,34.3974,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 3 · 미야지마 (당일치기) (2026-05-16)</name>
+      <description>6 stops</description>
+      <Placemark>
+        <name>1. 미야지마구치 (페리 출발)</name>
+        <description>📍 transit
+JR 페리 또는 마쓰다이 페리. 입도세 ¥100 별도</description>
+        <styleUrl>#day3-pin</styleUrl>
+        <Point><coordinates>132.3036,34.3083,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>2. 미야지마 페리 선착장</name>
+        <description>📍 ferry
+약 10분 항해</description>
+        <styleUrl>#day3-pin</styleUrl>
+        <Point><coordinates>132.3217,34.2989,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>3. 이쓰쿠시마 신사 (바다 위 토리이)</name>
+        <description>🕒 이른 아침 (9A 간조 노림)
+📍 sight
+간조 시 토리이까지 도보 가능</description>
+        <styleUrl>#day3-pin</styleUrl>
+        <Point><coordinates>132.3199,34.296,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>4. 다이쇼인 (사찰)</name>
+        <description>📍 sight</description>
+        <styleUrl>#day3-pin</styleUrl>
+        <Point><coordinates>132.3203,34.2917,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>5. 미센산 로프웨이 (모미지다니 역)</name>
+        <description>📍 sight
+왕복 2~3시간. 정상에서 세토내해 전망</description>
+        <styleUrl>#day3-pin</styleUrl>
+        <Point><coordinates>132.3236,34.2945,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>6. 미야지마 오모테산도 상점가</name>
+        <description>📍 shop
+단풍모양 케이크 · 미야지마 부르어리 · 사슴 구경</description>
+        <styleUrl>#day3-pin</styleUrl>
+        <Point><coordinates>132.321,34.298,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>미야지마 (당일치기) — 동선</name>
+        <styleUrl>#day3-line</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>132.3036,34.3083,0 132.3217,34.2989,0 132.3199,34.296,0 132.3203,34.2917,0 132.3236,34.2945,0 132.321,34.298,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 4 · 출국 (2026-05-17)</name>
+      <description>3 stops</description>
+      <Placemark>
+        <name>1. 이른 조식 — 시내</name>
+        <description>📍 food
+히로시마역 인근 (호텔 위치에 따라 조정)</description>
+        <styleUrl>#day4-pin</styleUrl>
+        <Point><coordinates>132.4753,34.3978,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>2. 공항 리무진 — 버스센터</name>
+        <description>📍 transit</description>
+        <styleUrl>#day4-pin</styleUrl>
+        <Point><coordinates>132.4569,34.3946,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>3. 히로시마 공항 (출국)</name>
+        <description>🕒 10:30
+📍 transit</description>
+        <styleUrl>#day4-pin</styleUrl>
+        <Point><coordinates>132.9194,34.4361,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>출국 — 동선</name>
+        <styleUrl>#day4-line</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>132.4753,34.3978,0 132.4569,34.3946,0 132.9194,34.4361,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>🍴 먹거리</name>
+      <Placemark>
+        <name>오코노미무라 (오코노미야키 빌딩)</name>
+        <description>📍 food
+20여개 점포가 한 건물에</description>
+        <styleUrl>#layer-food-pin</styleUrl>
+        <Point><coordinates>132.4602,34.3937,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>하치스케 (야키니쿠) — 예약</name>
+        <description>📍 food
+혼도리 인근. 예약 필수</description>
+        <styleUrl>#layer-food-pin</styleUrl>
+        <Point><coordinates>132.4596,34.394,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>야키가키노 하야시 (굴 · 미야지마)</name>
+        <description>📍 food
+구운 굴 명가</description>
+        <styleUrl>#layer-food-pin</styleUrl>
+        <Point><coordinates>132.3208,34.2978,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>우에노 (아나고메시 원조 · 미야지마구치)</name>
+        <description>📍 food
+아나고 덮밥. 페리 타기 전 추천</description>
+        <styleUrl>#layer-food-pin</styleUrl>
+        <Point><coordinates>132.3055,34.3083,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>미야지마 부르어리</name>
+        <description>📍 food
+히로시마 레몬 사와 · 크래프트 비어</description>
+        <styleUrl>#layer-food-pin</styleUrl>
+        <Point><coordinates>132.3214,34.2974,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>🛍 쇼핑</name>
+      <Placemark>
+        <name>혼도리 상점가 (本通)</name>
+        <description>📍 shop
+히로시마 메인 아케이드</description>
+        <styleUrl>#layer-shopping-pin</styleUrl>
+        <Point><coordinates>132.4584,34.3933,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>이온몰 히로시마 후추</name>
+        <description>📍 shop
+대형몰. 시간 남으면</description>
+        <styleUrl>#layer-shopping-pin</styleUrl>
+        <Point><coordinates>132.4778,34.3905,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>히로시마역 ekie</name>
+        <description>📍 shop
+역 안 쇼핑/식당</description>
+        <styleUrl>#layer-shopping-pin</styleUrl>
+        <Point><coordinates>132.4753,34.3978,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>❓ 미정</name>
+      <Placemark>
+        <name>사쿠라오 증류소</name>
+        <description>📍 sight
+하츠카이치. 위스키/진. 견학 예약 필요할 수 있음</description>
+        <styleUrl>#layer-optional-pin</styleUrl>
+        <Point><coordinates>132.3133,34.3617,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>오노미치 (자전거 섬도시)</name>
+        <description>📍 sight
+주말에만 갈 것 (시마나미 카이도)</description>
+        <styleUrl>#layer-optional-pin</styleUrl>
+        <Point><coordinates>133.1948,34.4099,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>📝 메모</name>
+      <Placemark>
+        <name>📝 이쓰쿠시마 간조 시각 (토리이까지 도보 가능)</name>
+        <description>5/15  간조 8A · 2P
+5/16  간조 9A · 3P
+→ 아침 일찍 신사 → 로프웨이 → 거리 구경 → 2P쯤 물 빠지면 토리이까지 걸어가기</description>
+        <Point><coordinates>132.3036,34.3083,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
